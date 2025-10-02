@@ -9,28 +9,27 @@ import {
   Users,
   Trophy,
   Activity,
-  BarChart3,
-  Settings,
+  // BarChart3,
+  // Calendar,
+  // Settings,
   Award,
-  Calendar,
   Menu,
   X,
-  Search,
-  Bell,
-  User,
+  // Search,
+  // Bell,
+  // User,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Input } from "@/components/ui/input";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
+import // DropdownMenu,
+// DropdownMenuContent,
+// DropdownMenuItem,
+// DropdownMenuLabel,
+// DropdownMenuSeparator,
+// DropdownMenuTrigger,
+"@/components/ui/dropdown-menu";
 
 const menuItems = [
   { name: "Overview", href: "/dashboard", icon: Home },
@@ -38,9 +37,9 @@ const menuItems = [
   { name: "Leaderboard", href: "/dashboard/leaderboard", icon: Trophy },
   { name: "Activities", href: "/dashboard/activities", icon: Activity },
   { name: "Rewards", href: "/dashboard/rewards", icon: Award },
-  { name: "Analytics", href: "/dashboard/analytics", icon: BarChart3 },
-  { name: "Schedule", href: "/dashboard/schedule", icon: Calendar },
-  { name: "Settings", href: "/dashboard/settings", icon: Settings },
+  // { name: "Analytics", href: "/dashboard/analytics", icon: BarChart3 },
+  // { name: "Schedule", href: "/dashboard/schedule", icon: Calendar },
+  // { name: "Settings", href: "/dashboard/settings", icon: Settings },
 ];
 
 export default function MobileNavbar() {
@@ -63,6 +62,7 @@ export default function MobileNavbar() {
             <div className="flex h-full flex-col gap-2">
               <div className="flex h-14 items-center border-b px-4">
                 <span className="text-xl font-semibold">QWIKKIE</span>
+                {/* 
                 <Button
                   variant="ghost"
                   size="icon"
@@ -71,6 +71,7 @@ export default function MobileNavbar() {
                 >
                   <X className="h-5 w-5" />
                 </Button>
+                */}
               </div>
               <nav className="grid items-start px-2 text-sm font-medium py-4">
                 {menuItems.map((item) => {
@@ -128,7 +129,7 @@ export default function MobileNavbar() {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex items-center gap-1">
+            {/* <div className="flex items-center gap-1">
               <Button
                 variant="ghost"
                 size="icon"
@@ -154,7 +155,7 @@ export default function MobileNavbar() {
                   <DropdownMenuItem>Logout</DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
-            </div>
+            </div> */}
           </>
         )}
       </div>
